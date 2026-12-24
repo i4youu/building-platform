@@ -6,7 +6,7 @@
 
 **[설치파일 받기](https://github.com/i4youu/building-platform/releases/latest)**
 
-위 화면의 Assets에서 `BuildingPlatform-Setup`으로 시작하고 `.exe`로 끝나는 파일을 누르십시오.
+위 화면의 Assets에서 `BuildingPlatform-Setup`으로 시작하고 `.exe`로 끝나는 파일 **하나만** 받으십시오. 나머지 파일은 받지 않아도 됩니다.
 
 ## 설치
 
